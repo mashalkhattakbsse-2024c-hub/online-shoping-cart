@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart - Dark Mode</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div id="login-overlay" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 1000; display: flex; justify-content: center; align-items: center;">
+    <div style="background: #222; padding: 30px; border-radius: 10px; text-align: center; border: 1px solid #00d2ff; box-shadow: 0 0 20px #00d2ff;">
+      <h2 style="color: #fff; margin-bottom: 20px;">👤 Login</h2>
+      <input type="email" id="user-email" placeholder="Enter your Email ID" style="padding: 10px; width: 250px; border-radius: 5px; border: none; margin-bottom: 15px;">
+      <br>
+      <button onclick="loginUser()" style="padding: 10px 20px; background: #00d2ff; border: none; font-weight: bold; cursor: pointer; border-radius: 5px;">Login & Shop</button>
+    </div>
+  </div>
+  <header>
+    <h1>🛒 Glowing Shopping Cart</h1>
+    <p id="welcome-msg" style="color: #00d2ff; font-weight: bold; display: none;">Welcome!</p>
+    
+    <button id="cart-btn">
+      View Cart (<span id="cart-count">0</span>)
+    </button>
+  </header>
+
+  <main id="product-list"></main>
+
+  <div id="cart-panel">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+
+    <p class="total">
+      Total: $<span id="total">0</span>
+    </p>
+
+    <button id="checkout-btn">Checkout</button>
+    <button id="close-cart">Close</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
